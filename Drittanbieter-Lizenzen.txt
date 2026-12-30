@@ -1,0 +1,161 @@
+﻿======================================================================
+ Felix's Street Car Race DELUXE
+ Lizenzen der Bestandteile anderer Anbieter · Third-party licenses
+======================================================================
+
+Das Spiel enthält die folgenden Bestandteile. Für sie gelten die
+jeweils genannten Lizenzen. Rechte, die sich aus diesen Lizenzen
+ergeben, werden durch die Lizenz des Spiels nicht eingeschränkt. Das
+gilt auch für das Recht aus der LGPL, die Bibliothek pygame zu ändern
+oder auszutauschen und das Programm dafür zu untersuchen.
+
+The game contains the following components, each under the license
+named. The license of the game does not restrict any rights arising
+from these licenses. This includes the right under the LGPL to modify
+or replace the pygame library and to examine the program for that
+purpose.
+
+Auf Anfrage stellt der Autor die Angaben und Dateien bereit, die für
+den Austausch der LGPL-Bibliotheken nötig sind:
+tool-entwicklung@sattler-it.de
+
+
+GRAFIKEN / GRAPHICS
+----------------------------------------------------------------------
+Häuser, Bäume und Verkehrsautos: gerendert aus 3D-Modellen von Kenney
+  Car Kit, Starter Kit Racing, Starter Kit City Builder
+  Lizenz: CC0 1.0 (gemeinfrei / public domain)
+  https://kenney.nl
+Roter Sportwagen, Pokal, Abzeichen und Programmsymbol: eigene Entwürfe
+  © 2026 Sattler IT-Service
+
+
+PROGRAMMBIBLIOTHEKEN / LIBRARIES
+----------------------------------------------------------------------
+Python 3.14         Python Software Foundation License
+                    Text: Python-Lizenz.txt      https://www.python.org
+pygame-ce           GNU LGPL 2.1 oder neuer
+                    Text: LGPL-2.1.txt           https://pyga.me
+OpenSSL             Apache License 2.0
+                    Text: Apache-2.0.txt         https://www.openssl.org
+Nuitka (Laufzeit)   Apache License 2.0
+                    Text: Apache-2.0.txt         https://nuitka.net
+NumPy, OpenBLAS     BSD-Lizenz (3-Clause)        https://numpy.org
+Microsoft Visual C++ Runtime
+                    Weitergabe nach den Bedingungen von Microsoft
+
+Bestandteile von Python:
+Zstandard           BSD-Lizenz (3-Clause)        https://facebook.github.io/zstd
+bzip2               bzip2-Lizenz (BSD-Art)       https://sourceware.org/bzip2
+liblzma             gemeinfrei / 0BSD            https://tukaani.org/xz
+libffi, Expat       MIT-Lizenz                   https://libexpat.github.io
+zlib                zlib-Lizenz                  https://zlib.net
+
+Bestandteile von pygame-ce:
+SDL2, SDL2_image, SDL2_mixer, SDL2_ttf
+                    zlib-Lizenz                  https://www.libsdl.org
+libpng              libpng-Lizenz                http://www.libpng.org
+libjpeg-turbo       IJG- und BSD-Lizenz          https://libjpeg-turbo.org
+libtiff             libtiff-Lizenz (BSD-Art)     https://libtiff.gitlab.io/libtiff
+libwebp             BSD-Lizenz (3-Clause)        https://developers.google.com/speed/webp
+FreeType            FreeType-Lizenz (FTL)        https://freetype.org
+HarfBuzz            MIT-Lizenz (alte Fassung)    https://harfbuzz.github.io
+libogg, libopus, opusfile
+                    BSD-Lizenz (3-Clause)        https://xiph.org
+WavPack             BSD-Lizenz (3-Clause)        https://www.wavpack.com
+libxmp              MIT-Lizenz                   https://xmp.sourceforge.net
+PortMidi            MIT-Lizenz                   https://github.com/PortMidi/portmidi
+FreeSansBold        GNU GPL mit Schriftausnahme  https://www.gnu.org/software/freefont
+
+This software is based in part on the work of the Independent JPEG
+Group. Portions of this software are copyright © The FreeType Project
+(www.freetype.org). All rights reserved.
+
+
+ZLIB-LIZENZ (SDL2, SDL2_image, SDL2_mixer, SDL2_ttf, zlib)
+----------------------------------------------------------------------
+Simple DirectMedia Layer, Copyright (C) Sam Lantinga
+zlib, Copyright (C) Jean-loup Gailly and Mark Adler
+
+This software is provided 'as-is', without any express or implied
+warranty. In no event will the authors be held liable for any damages
+arising from the use of this software.
+
+Permission is granted to anyone to use this software for any purpose,
+including commercial applications, and to alter it and redistribute it
+freely, subject to the following restrictions:
+
+1. The origin of this software must not be misrepresented; you must not
+   claim that you wrote the original software. If you use this software
+   in a product, an acknowledgment in the product documentation would
+   be appreciated but is not required.
+2. Altered source versions must be plainly marked as such, and must not
+   be misrepresented as being the original software.
+3. This notice may not be removed or altered from any source
+   distribution.
+
+
+BSD-LIZENZ, 3-CLAUSE
+(NumPy, OpenBLAS, Zstandard, libwebp, libogg, libopus, opusfile, WavPack)
+----------------------------------------------------------------------
+Copyright (c) NumPy Developers
+Copyright (c) The OpenBLAS Project
+Copyright (c) Meta Platforms, Inc. and affiliates
+Copyright (c) David Bryant (WavPack)
+Copyright (c) Google Inc.
+Copyright (c) Xiph.Org Foundation, Skype Limited, Octasic, Jean-Marc
+Valin, Timothy B. Terriberry, CSIRO, Gregory Maxwell, Mark Borgerding,
+Erik de Castro Lopo
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+- Redistributions of source code must retain the above copyright
+  notice, this list of conditions and the following disclaimer.
+- Redistributions in binary form must reproduce the above copyright
+  notice, this list of conditions and the following disclaimer in the
+  documentation and/or other materials provided with the distribution.
+- Neither the name of the copyright holders nor the names of its
+  contributors may be used to endorse or promote products derived from
+  this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+MIT-LIZENZ (libffi, Expat, libxmp, PortMidi)
+----------------------------------------------------------------------
+Copyright (c) Anthony Green, Red Hat, Inc. and others (libffi)
+Copyright (c) Thai Open Source Software Center Ltd, Clark Cooper and
+Expat maintainers (Expat)
+Copyright (c) Claudio Matsuoka and Hipolito Carraro Jr (libxmp)
+Copyright (c) Ross Bencina, Phil Burk, Roger B. Dannenberg (PortMidi)
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be included
+in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

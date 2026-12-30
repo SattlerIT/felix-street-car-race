@@ -1,0 +1,143 @@
+﻿======================================================================
+ Felix's Street Car Race DELUXE
+ Lizenz und Haftungsausschluss · License and disclaimer
+ © 2026 Sattler IT-Service, Greifenstein · Hans Udo Sattler
+======================================================================
+
+ 1. DEUTSCH                     2. ENGLISH
+
+
+======================================================================
+ DEUTSCH
+======================================================================
+
+LIZENZ - Felix's Street Car Race DELUXE
+© 2026 Sattler IT-Service, Greifenstein
+Spielidee: Felix
+Autor: Hans Udo Sattler
+
+Freeware – kostenlose Nutzung und Weitergabe erlaubt.
+Kommerzielle Weiterverwendung oder Modifikation ohne Genehmigung nicht
+gestattet.
+Kontakt: tool-entwicklung@sattler-it.de
+
+Das Spiel verwendet Bestandteile anderer Anbieter. Für diese gelten
+deren eigene Lizenzen, siehe Drittanbieter-Lizenzen.txt.
+
+
+HAFTUNGSAUSSCHLUSS (DISCLAIMER)
+
+Alle Angaben ohne Gewähr. Irrtümer vorbehalten.
+
+Felix's Street Car Race DELUXE ist ein kostenloses Spiel. Es arbeitet
+nach bestem Wissen zuverlässig, eine fehlerfreie Funktion auf jedem
+System und in jeder Konstellation kann jedoch nicht zugesichert werden.
+
+1. Hinweis zu schnellen Bildwechseln
+   Das Spiel zeigt schnelle Bewegungen, Explosionen, blinkende
+   Anzeigen und ein kurz wackelndes Bild. Bei Menschen mit
+   fotosensibler Epilepsie können solche Bilder Anfälle auslösen.
+   Wer davon betroffen ist oder betroffen sein könnte, sollte vor dem
+   Spielen ärztlichen Rat einholen. Beenden Sie das Spiel bei
+   Schwindel, Sehstörungen oder Unwohlsein.
+
+2. Verkehrsübungsplatz
+   Der Verkehrsübungsplatz stellt eine Auswahl von Verkehrsregeln
+   vereinfacht dar. Er ist ein Spiel und ersetzt weder die
+   Verkehrserziehung noch den Unterricht in einer Fahrschule. Im
+   Straßenverkehr gilt die Straßenverkehrsordnung.
+
+3. Unfälle im Spiel
+   Unfälle, Geschwindigkeiten und Fahrverhalten sind frei erfunden und
+   haben kein reales Vorbild. Die dargestellten Fahrzeuge sind keine
+   Nachbildungen bestimmter Marken oder Modelle.
+
+4. Spielstand
+   Rekord, Pokal und Abzeichen werden im Ordner Config auf dem eigenen
+   PC gespeichert. Für den Erhalt des Spielstands wird keine
+   Verantwortung übernommen.
+
+5. Datenschutz
+   Das Spiel benötigt keine Internetverbindung und überträgt keine
+   Daten. Es enthält keine Werbung und keine Käufe.
+
+6. Nutzung auf eigene Verantwortung
+   Die Verwendung des Spiels erfolgt auf eigene Verantwortung. Über
+   Spieldauer und Eignung für Kinder entscheiden die Eltern oder
+   Erziehungsberechtigten.
+
+7. Haftungsausschluss
+   Eine Haftung für Schäden, Datenverluste oder Vermögensschäden, die
+   aus der Nutzung des Spiels entstehen, ist – soweit gesetzlich
+   zulässig – ausgeschlossen.
+
+----------------------------------------------------------------------
+Kontakt:       tool-entwicklung@sattler-it.de
+Projektseite:  https://sattlerit.github.io/coole-games/
+----------------------------------------------------------------------
+
+
+======================================================================
+ ENGLISH
+======================================================================
+
+LICENSE - Felix's Street Car Race DELUXE
+© 2026 Sattler IT-Service, Greifenstein
+Game idea: Felix
+Author: Hans Udo Sattler
+
+Freeware – free use and redistribution permitted.
+Commercial reuse or modification without permission is not allowed.
+Contact: tool-entwicklung@sattler-it.de
+
+The game uses components from other providers. These are subject to
+their own licenses, see Drittanbieter-Lizenzen.txt.
+
+
+DISCLAIMER
+
+All information is provided without guarantee. Errors excepted.
+
+Felix's Street Car Race DELUXE is a free game. It works reliably to the
+best of our knowledge; however, error-free operation on every system
+and in every configuration cannot be guaranteed. The game is in German.
+
+1. Note on rapidly changing images
+   The game shows fast movement, explosions, blinking displays and a
+   briefly shaking picture. Such images can trigger seizures in people
+   with photosensitive epilepsy. Anyone who is or may be affected
+   should seek medical advice before playing. Stop playing if you feel
+   dizzy or unwell or have problems with your vision.
+
+2. Traffic training area
+   The traffic training area shows a selection of German traffic rules
+   in simplified form. It is a game and replaces neither road safety
+   education nor lessons at a driving school. On the road, the traffic
+   regulations of the respective country apply.
+
+3. Accidents in the game
+   Accidents, speeds and driving behaviour are fictitious and not
+   modelled on real events. The vehicles shown are not replicas of
+   particular brands or models.
+
+4. Saved game
+   High score, trophy and badges are saved in the Config folder on
+   your own PC. No responsibility is accepted for the preservation of
+   the saved game.
+
+5. Privacy
+   The game needs no internet connection and transmits no data. It
+   contains no advertising and no purchases.
+
+6. Use at your own risk
+   Using the game is at your own risk. Parents or guardians decide how
+   long children play and whether the game is suitable for them.
+
+7. Limitation of liability
+   Liability for damage, data loss or financial loss arising from the
+   use of the game is excluded to the extent permitted by law.
+
+----------------------------------------------------------------------
+Contact:       tool-entwicklung@sattler-it.de
+Project page:  https://sattlerit.github.io/coole-games/
+----------------------------------------------------------------------
